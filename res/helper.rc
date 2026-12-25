@@ -1,0 +1,6 @@
+#include <windows.h>
+#include "jax_resources.h"
+
+#pragma code_page(65001)
+
+1 RT_MANIFEST "app.manifest"
